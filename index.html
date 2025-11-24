@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio con Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .boton-info {
+            border-color: #0dcaf0;
+            color: #0dcaf0;
+        }
+        .boton-info:hover {
+            background-color: #0dcaf0;
+            color: white;
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Hugo Lozano</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#presentacion">Presentación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-10 text-center my-5 py-5 bg-light">
+
+                <h2 class="display-4">Hugo Lozano Gallardo</h2>
+                <h1 class="display-2 text-primary">Software Developer</h1>
+            </div>
+        </div>
+    
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div id="about" class="my-5">
+
+                    <h2 class="mb-4 border-bottom pb-2">About Me</h2>
+                    <p class="lead">Hola, soy Hugo Lozano Gallardo, un estudiante de Desarrollo de Aplicaiones Web 
+                        al que le encanta aprender cosas nuevas, apasionado por la inteligencia artificial 
+                        y automatización.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+
+
+
+        <div id="video" class="my-5">
+            <div class="row justify-content-center" id ="presentacion">
+                <div class="col-lg-10">
+                    <h2 class="mb-4 border-bottom pb-2">Presentación</h2>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+
+                    <video id="Video" preload poster="/preload.png" class="w-100" alt = "Video de presentación">
+                        <source src="/presentacion.mp4" type="video/mp4">
+                        <source src="/presentacion.webm" type="video/webm">
+                        <source src="/presentacion.ogv" type="video/ogv">
+                    </video>
+                    
+
+                    <div class="d-flex justify-content-center gap-2 mt-2">
+                        <button class="btn btn-outline-primary" onclick="document.getElementById('Video').play()" 
+                                data-bs-toggle="tooltip" data-bs-placement="bottom" title="Iniciar la reproducción del video">
+                            Play
+                        </button>
+                        <button class="btn btn-outline-secondary" onclick="document.getElementById('Video').pause()" 
+                                data-bs-toggle="tooltip" data-bs-placement="bottom" title="Pausar la reproducción actual">
+                            Pause
+                        </button>
+                        <button class="btn btn-outline-danger" onclick="document.getElementById('Video').muted = !document.getElementById('Video').muted" 
+                                data-bs-toggle="tooltip" data-bs-placement="bottom" title="Activar o desactivar el sonido">
+                            Mute
+                        </button>
+                        <button type="button" class="btn boton-info ms-auto" data-bs-toggle="modal" data-bs-target="#info">
+                            Info
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="modal fade" id="info" tabindex="-1" aria-labelledby="infoLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="infoLabel">Información</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <h2 class="fs-5">Controles del Video</h2>
+                        <p>Utiliza los siguientes botones para controlar la reproducción:</p>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">
+                                <strong>Play:</strong> Inicia la reproducción del video.
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Pause:</strong> Detiene temporalmente la reproducción.
+                            </li>
+                            <li class="list-group-item">
+                                <strong>Mute:</strong> Activa o desactiva el sonido del video.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-10">
+                <div id="projects" class="my-5">
+                    <h2 class="mb-4 border-bottom pb-2">Proyectos Personales</h2>
+                    
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover align-middle">
+
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Descripción</th>
+                            <th>Herramientas</th>
+                        </tr>
+                    </thead>
+                    
+
+                    <tbody>
+                        
+                        <tr>
+                            <td>Resumen de Audios</td>
+                            <td>Transcripción de audio automática y posterior resumen mediante IA completamente en local.</td>
+                            <td>
+                                <div class="d-flex gap-1 flex-wrap">
+                                    <span class="badge bg-secondary">Python</span>
+                                    <span class="badge bg-secondary">Whisper</span>
+                                    <span class="badge bg-secondary">Ollama</span>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>KriterIA</td>
+                            <td>Aplicación Web que ayuda en la elección de productos adaptados a las necesidades específicas de cada usuario, utilizando IA en todo el proceso. Los usuarios ahorran tiempo y evitan complicaciones al explorar nuevos mercados, permitiéndoles comprar la mejor opción y comprender por qué eligen ese producto.</td>
+                            <td>
+                                <div class="d-flex gap-1 flex-wrap">
+                                    <span class="badge bg-secondary">Node.js</span>
+                                    <span class="badge bg-secondary">Express</span>
+                                    <span class="badge bg-secondary">Gemini API</span>
+                                    <span class="badge bg-secondary">HTML</span>
+                                    <span class="badge bg-secondary">CSS</span>
+                                    <span class="badge bg-secondary">React</span>
+                                    <span class="badge bg-secondary">MongoDB</span>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Home Lab Server</td>
+                            <td>Servidor casero con un portatil antiguo en el que se alojan varias aplicaciones personales.</td>
+                            <td>
+                                <div class="d-flex gap-1 flex-wrap">
+                                    <span class="badge bg-secondary">Linux</span>
+                                </div>
+                            </td>
+                        </tr>
+                        
+                        <tr>
+                            <td>Avisos F1</td>
+                            <td>Control de tira con WLED sobre datos en tiempo real sobre la F1</td>
+                            <td>
+                                <div class="d-flex gap-1 flex-wrap">
+                                    <span class="badge bg-secondary">WLED</span>
+                                    <span class="badge bg-secondary">Python</span>
+                                </div>
+                            </td>
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+        
+        
+
+        <div id="contact" class="my-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h2 class="mb-4 border-bottom pb-2">Contacto</h2>
+                </div>
+            </div>
+
+
+            <div class="row justify-content-center mb-4">
+                <div class="col-lg-8">
+                    <p>
+                        <button class="btn btn-info text-white" type="button" data-bs-toggle="collapse" data-bs-target="#masinfo">
+                            Ver información adicional
+                        </button>
+                    </p>
+                    <div class="collapse" id="masinfo">
+                        <div class="card card-body bg-light">
+                            Aquí tienes mi enlace a Linkedin y mi correo electrónico, donde puedes ver más sobre mí o consultarme lo que quieras.
+                            <br><strong>Linkedin:</strong> <a>https://www.linkedin.com/in/hugo-lozano-gallardo-698612338/</a>
+                            <br><strong>Correo:</strong> hugologa22@gmail.com
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form>
+
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nombre:</label>
+                            <input type="text" class="form-control" id="name" name="name" placeholder="Tu empresa aquí..." required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email:</label>
+                            <input type="email" class="form-control" id="email" name="email" placeholder="Tu contacto aquí..." required>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Mensaje:</label>
+                            <textarea class="form-control" id="message" name="message" rows="4" placeholder="En qué puedo ayudarte..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        
+        
+
+        
+        
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Hugo Lozano Gallardo. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
